@@ -67,12 +67,12 @@
  "/blog": {
   "published": "2026-11-24",
   "modified": "2026-11-29",
-  "hash": "a2b54fb42f7dd858"
+  "hash": "05b810b442ad70d8"
  },
  "/blog/lo-shu-grid-missing-8": {
   "published": "2026-11-28",
-  "modified": "2026-11-28",
-  "hash": "c45ca696c9565c41"
+  "modified": "2026-11-29",
+  "hash": "b72efd2b72dd9be0"
  },
  "/blog/lucky-number-by-date-of-birth": {
   "published": "2026-11-26",
@@ -83,6 +83,11 @@
   "published": "2026-11-24",
   "modified": "2026-11-28",
   "hash": "bbc2735f60bb5ab6"
+ },
+ "/blog/repeated-numbers-lo-shu-grid": {
+  "published": "2026-11-29",
+  "modified": "2026-11-29",
+  "hash": "080c1969914a26bb"
  },
  "/contact": {
   "published": "2026-11-24",
@@ -257,7 +262,7 @@
  "/sitemap": {
   "published": "2026-11-24",
   "modified": "2026-11-29",
-  "hash": "b13e9ab4bf3ec572"
+  "hash": "f6bbe18af39b029b"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
