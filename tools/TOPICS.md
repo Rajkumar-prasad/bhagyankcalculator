@@ -15,12 +15,12 @@ If a topic would duplicate an existing page, adjust the angle or move it down an
 - [x] मूलांक 5 भाग्यांक 8: स्वभाव, करियर और शादी - "mulank 5 bhagyank 8" [E] (HI) - tool: /hi, /moolank-calculator - published 2026-11-28 at /hi/blog/mulank-5-bhagyank-8 (re-checked [E]: only astromedha has an exact-match page (English); Aaj Tak/Amar Ujala results are off-target daily predictions; angle: who has this pair (5/14/23 + month-year shortcut), Budh-Shani friendship table, career list, partner-number table, Lo Shu silver yog for 23rd-born)
 - [x] Lo Shu Grid missing number 8: meaning and simple remedies - "lo shu grid missing 8" [E] (EN) - tool: /lo-shu-grid-calculator - published 2026-11-28 at /blog/lo-shu-grid-missing-8 (re-checked [E]: Scribd, Wikipedia/maths pages and astromedha rank; angle: check if Mulank/Bhagyank fill the 8, how common (49% of 1960-2009 dates, 0% for 1980s births), the 3 lines 8 blocks, money habits + traditional remedies, mistakes)
 - [x] भाग्यांक 8 असणाऱ्यांसाठी करिअर आणि पैसा - "bhagyank 8 career marathi" [E] (MR) - tool: /mr, /mr/bhagyank/8 - published 2026-11-29 at /mr/blog/bhagyank-8-career-ani-paisa (re-checked [E]: no Marathi pages rank; English query shows TV/actress pages, Hindi query shows astromedha/thin niche pages and off-target daily predictions; angle: Maharashtra examples (MPSC, MIDC, sahakari banks), course-by-interest table, age-stage table, govt job + UPSC 1,009 stat, job vs business, money habits)
+- [x] भाग्यांक 6 वालों की शादी और जीवनसाथी - "bhagyank 6 marriage" / "भाग्यांक 6 शादी" [M] (HI) - tool: /hi, /hi/bhagyank/6 - published 2026-11-29 at /hi/blog/bhagyank-6-shaadi-aur-jeevansathi (re-checked: English query shows only TV-serial pages [E]; Hindi query shows niche sites (astromedha, panchangbodh, daanyam) and off-target Amar Ujala/Patrika mulank posts [M]; angle: 3 worked examples incl. 33, spouse strengths/challenges table, full partner-bhagyank 1-9 table, how Mulank 6/2/8 changes it, Shukra-ast and Friday tradition, NASA Venus stat)
 
 ## Queue
 Ordered easiest-to-rank first. Difficulty from a live Google check on 2026-11-27: [E] easy (weak or off-topic results,
 forums/PDFs/thin pages ranking), [M] medium (a few niche sites with real pages). Re-check before writing (CONTENT_GUIDE section 1a).
 
-- [ ] भाग्यांक 6 वालों की शादी और जीवनसाथी - "bhagyank 6 marriage" [E] (HI) - tool: /hi, /hi/bhagyank/6
 - [ ] Repeated numbers in Lo Shu Grid (11, 222, 999): what they mean - "repeated numbers lo shu grid" [E] (EN) - tool: /lo-shu-grid-calculator
 - [ ] मूलांक 1 भाग्यांक 8: सूर्य और शनि का मेल - "mulank 1 bhagyank 8" [E] (HI) - tool: /hi, /moolank-calculator
 - [ ] लो शू ग्रिड में गोल्डन योग (4-5-6) क्या है - "lo shu grid golden yog" [E] (HI) - tool: /lo-shu-grid-calculator
