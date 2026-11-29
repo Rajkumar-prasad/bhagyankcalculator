@@ -66,8 +66,8 @@
  },
  "/blog": {
   "published": "2026-11-24",
-  "modified": "2026-11-28",
-  "hash": "da50c66ba10829b7"
+  "modified": "2026-11-29",
+  "hash": "18a9b1773439169b"
  },
  "/blog/lo-shu-grid-missing-8": {
   "published": "2026-11-28",
@@ -146,8 +146,8 @@
  },
  "/hi/blog/bhagyank-8-career-aur-paisa": {
   "published": "2026-11-27",
-  "modified": "2026-11-28",
-  "hash": "797019b4e149247a"
+  "modified": "2026-11-29",
+  "hash": "928bb092a6c28fae"
  },
  "/hi/blog/lo-shu-grid-me-5-missing": {
   "published": "2026-11-28",
@@ -229,10 +229,15 @@
   "modified": "2026-11-24",
   "hash": "10ab10b20e18305b"
  },
+ "/mr/blog/bhagyank-8-career-ani-paisa": {
+  "published": "2026-11-29",
+  "modified": "2026-11-29",
+  "hash": "40dc747cc2a3a3dc"
+ },
  "/mr/blog/bhagyank-kasa-kadhaycha": {
   "published": "2026-11-27",
-  "modified": "2026-11-27",
-  "hash": "5160392ff90dc5bf"
+  "modified": "2026-11-29",
+  "hash": "73ba6bea7c0dbad4"
  },
  "/namank-calculator": {
   "published": "2026-11-24",
@@ -246,8 +251,8 @@
  },
  "/sitemap": {
   "published": "2026-11-24",
-  "modified": "2026-11-28",
-  "hash": "ee9e18366e8581c3"
+  "modified": "2026-11-29",
+  "hash": "82ea92a2d71cbfe2"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
