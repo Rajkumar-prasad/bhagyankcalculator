@@ -66,8 +66,8 @@
  },
  "/blog": {
   "published": "2026-11-24",
-  "modified": "2026-12-01",
-  "hash": "e7f8593276206da8"
+  "modified": "2026-12-02",
+  "hash": "5b7f11323de320eb"
  },
  "/blog/bhagyank-11-or-2": {
   "published": "2026-12-01",
@@ -186,13 +186,18 @@
  },
  "/hi/blog/mulank-1-bhagyank-8": {
   "published": "2026-11-30",
-  "modified": "2026-11-30",
-  "hash": "5972697f9a59e66b"
+  "modified": "2026-12-02",
+  "hash": "64dd9ca0ef878f51"
  },
  "/hi/blog/mulank-5-bhagyank-8": {
   "published": "2026-11-28",
-  "modified": "2026-11-30",
-  "hash": "24cfe99dd08679a1"
+  "modified": "2026-12-02",
+  "hash": "79295f8fa65d298e"
+ },
+ "/hi/blog/mulank-8-bhagyank-8": {
+  "published": "2026-12-02",
+  "modified": "2026-12-02",
+  "hash": "18f5e4fd085dcd26"
  },
  "/hi/blog/mulank-aur-bhagyank-me-antar": {
   "published": "2026-11-25",
@@ -291,8 +296,8 @@
  },
  "/sitemap": {
   "published": "2026-11-24",
-  "modified": "2026-12-01",
-  "hash": "1c1a7f7550b085a4"
+  "modified": "2026-12-02",
+  "hash": "10585e8f2e20d5b4"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
