@@ -67,7 +67,7 @@
  "/blog": {
   "published": "2026-11-24",
   "modified": "2026-12-02",
-  "hash": "630b8a9807017241"
+  "hash": "3577f11d61398c40"
  },
  "/blog/bhagyank-11-or-2": {
   "published": "2026-12-01",
@@ -211,8 +211,8 @@
  },
  "/hi/blog/shaadi-ke-liye-mulank-bhagyank-milan": {
   "published": "2026-11-24",
-  "modified": "2026-11-29",
-  "hash": "5725577efb19c03b"
+  "modified": "2026-12-02",
+  "hash": "ec2e3431992b163f"
  },
  "/lo-shu-grid-calculator": {
   "published": "2026-11-24",
@@ -284,10 +284,15 @@
   "modified": "2026-12-01",
   "hash": "027d305b731a9371"
  },
+ "/mr/blog/lagnasathi-mulank-bhagyank-julavani": {
+  "published": "2026-12-02",
+  "modified": "2026-12-02",
+  "hash": "b4f1e3e1acebafac"
+ },
  "/mr/blog/mulank-ani-bhagyank-farak": {
   "published": "2026-12-01",
-  "modified": "2026-12-01",
-  "hash": "d16cc77af30553bd"
+  "modified": "2026-12-02",
+  "hash": "a97016bc1ac8c670"
  },
  "/namank-calculator": {
   "published": "2026-11-24",
@@ -302,7 +307,7 @@
  "/sitemap": {
   "published": "2026-11-24",
   "modified": "2026-12-02",
-  "hash": "f0bcc90deb6972d6"
+  "hash": "daece8faddd27bdf"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
