@@ -67,7 +67,7 @@
  "/blog": {
   "published": "2026-11-24",
   "modified": "2026-12-03",
-  "hash": "10d0bfd62b6469cb"
+  "hash": "cebd53a9e7bde518"
  },
  "/blog/bhagyank-11-or-2": {
   "published": "2026-12-01",
@@ -171,8 +171,13 @@
  },
  "/hi/blog/bhagyank-4-career": {
   "published": "2026-11-30",
-  "modified": "2026-12-02",
-  "hash": "05c2a89d2b82b7c7"
+  "modified": "2026-12-03",
+  "hash": "7075f55d3b700ec1"
+ },
+ "/hi/blog/bhagyank-5-business": {
+  "published": "2026-12-03",
+  "modified": "2026-12-03",
+  "hash": "ed191717f10f7464"
  },
  "/hi/blog/bhagyank-6-shaadi-aur-jeevansathi": {
   "published": "2026-11-29",
@@ -201,8 +206,8 @@
  },
  "/hi/blog/mulank-5-bhagyank-8": {
   "published": "2026-11-28",
-  "modified": "2026-12-02",
-  "hash": "79295f8fa65d298e"
+  "modified": "2026-12-03",
+  "hash": "09b3e36812f29c42"
  },
  "/hi/blog/mulank-8-bhagyank-8": {
   "published": "2026-12-02",
@@ -312,7 +317,7 @@
  "/sitemap": {
   "published": "2026-11-24",
   "modified": "2026-12-03",
-  "hash": "3ab7da95052eff12"
+  "hash": "6cdb671fab898e05"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
