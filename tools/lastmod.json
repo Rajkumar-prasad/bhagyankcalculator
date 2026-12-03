@@ -66,13 +66,18 @@
  },
  "/blog": {
   "published": "2026-11-24",
-  "modified": "2026-12-02",
-  "hash": "3577f11d61398c40"
+  "modified": "2026-12-03",
+  "hash": "10d0bfd62b6469cb"
  },
  "/blog/bhagyank-11-or-2": {
   "published": "2026-12-01",
-  "modified": "2026-12-01",
-  "hash": "d5dd41db04ca54f9"
+  "modified": "2026-12-03",
+  "hash": "dc8954e570a6d640"
+ },
+ "/blog/bhagyank-vs-life-path-number": {
+  "published": "2026-12-03",
+  "modified": "2026-12-03",
+  "hash": "f7d4361375f7a5a7"
  },
  "/blog/lo-shu-grid-missing-1": {
   "published": "2026-12-01",
@@ -86,8 +91,8 @@
  },
  "/blog/lucky-number-by-date-of-birth": {
   "published": "2026-11-26",
-  "modified": "2026-12-01",
-  "hash": "ee3f639d8f0974b5"
+  "modified": "2026-12-03",
+  "hash": "d9c9d42d0e9d0cf4"
  },
  "/blog/mulank-bhagyank-combination": {
   "published": "2026-11-24",
@@ -306,8 +311,8 @@
  },
  "/sitemap": {
   "published": "2026-11-24",
-  "modified": "2026-12-02",
-  "hash": "daece8faddd27bdf"
+  "modified": "2026-12-03",
+  "hash": "3ab7da95052eff12"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
