@@ -67,7 +67,7 @@
  "/blog": {
   "published": "2026-11-24",
   "modified": "2026-12-04",
-  "hash": "cdbd089e70ae6242"
+  "hash": "62351459d8a3e6aa"
  },
  "/blog/bhagyank-11-or-2": {
   "published": "2026-12-01",
@@ -306,8 +306,13 @@
  },
  "/mr/blog/bhagyank-kasa-kadhaycha": {
   "published": "2026-11-27",
-  "modified": "2026-12-01",
-  "hash": "027d305b731a9371"
+  "modified": "2026-12-04",
+  "hash": "2be59bac1f49c31f"
+ },
+ "/mr/blog/janmatarkhevarun-shubh-rang": {
+  "published": "2026-12-04",
+  "modified": "2026-12-04",
+  "hash": "4fe4117484e6dc39"
  },
  "/mr/blog/lagnasathi-mulank-bhagyank-julavani": {
   "published": "2026-12-02",
@@ -316,8 +321,8 @@
  },
  "/mr/blog/mulank-ani-bhagyank-farak": {
   "published": "2026-12-01",
-  "modified": "2026-12-02",
-  "hash": "a97016bc1ac8c670"
+  "modified": "2026-12-04",
+  "hash": "efb448707a4aa004"
  },
  "/namank-calculator": {
   "published": "2026-11-24",
@@ -332,7 +337,7 @@
  "/sitemap": {
   "published": "2026-11-24",
   "modified": "2026-12-04",
-  "hash": "b277c84178cb7969"
+  "hash": "6693c062dead1619"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
