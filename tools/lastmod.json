@@ -66,8 +66,8 @@
  },
  "/blog": {
   "published": "2026-11-24",
-  "modified": "2026-12-04",
-  "hash": "62351459d8a3e6aa"
+  "modified": "2026-12-05",
+  "hash": "1e2f0037dbf8519e"
  },
  "/blog/bhagyank-11-or-2": {
   "published": "2026-12-01",
@@ -216,8 +216,13 @@
  },
  "/hi/blog/mulank-1-bhagyank-8": {
   "published": "2026-11-30",
-  "modified": "2026-12-02",
-  "hash": "64dd9ca0ef878f51"
+  "modified": "2026-12-05",
+  "hash": "d24f9e42e536b644"
+ },
+ "/hi/blog/mulank-2-bhagyank-9": {
+  "published": "2026-12-05",
+  "modified": "2026-12-05",
+  "hash": "a48cf09a848751c3"
  },
  "/hi/blog/mulank-5-bhagyank-8": {
   "published": "2026-11-28",
@@ -236,8 +241,8 @@
  },
  "/hi/blog/shaadi-ke-liye-mulank-bhagyank-milan": {
   "published": "2026-11-24",
-  "modified": "2026-12-02",
-  "hash": "ec2e3431992b163f"
+  "modified": "2026-12-05",
+  "hash": "d213cacf2c9279f2"
  },
  "/lo-shu-grid-calculator": {
   "published": "2026-11-24",
@@ -336,8 +341,8 @@
  },
  "/sitemap": {
   "published": "2026-11-24",
-  "modified": "2026-12-04",
-  "hash": "6693c062dead1619"
+  "modified": "2026-12-05",
+  "hash": "22b773ea8e02f59a"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
