@@ -67,12 +67,17 @@
  "/blog": {
   "published": "2026-11-24",
   "modified": "2026-12-06",
-  "hash": "9f1c83b3daf677f1"
+  "hash": "f24e30a6a0e2e552"
  },
  "/blog/bhagyank-11-or-2": {
   "published": "2026-12-01",
-  "modified": "2026-12-03",
-  "hash": "dc8954e570a6d640"
+  "modified": "2026-12-06",
+  "hash": "4d0d34920c5a17ff"
+ },
+ "/blog/bhagyank-2-marriage": {
+  "published": "2026-12-06",
+  "modified": "2026-12-06",
+  "hash": "226495d5f1bbd93e"
  },
  "/blog/bhagyank-vs-life-path-number": {
   "published": "2026-12-03",
@@ -106,8 +111,8 @@
  },
  "/blog/mulank-bhagyank-combination": {
   "published": "2026-11-24",
-  "modified": "2026-11-28",
-  "hash": "bbc2735f60bb5ab6"
+  "modified": "2026-12-06",
+  "hash": "52bcac85cf2f10dc"
  },
  "/blog/repeated-numbers-lo-shu-grid": {
   "published": "2026-11-29",
@@ -357,7 +362,7 @@
  "/sitemap": {
   "published": "2026-11-24",
   "modified": "2026-12-06",
-  "hash": "5988d402438cd19a"
+  "hash": "9926c8c2807889f2"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
