@@ -66,8 +66,8 @@
  },
  "/blog": {
   "published": "2026-11-24",
-  "modified": "2026-12-06",
-  "hash": "2b8087c19fbf0f03"
+  "modified": "2026-12-07",
+  "hash": "a0054a9b24579281"
  },
  "/blog/bhagyank-11-or-2": {
   "published": "2026-12-01",
@@ -324,15 +324,20 @@
   "modified": "2026-11-24",
   "hash": "10ab10b20e18305b"
  },
+ "/mr/blog/bhagyank-1-career": {
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "hash": "368205da95d2a1bd"
+ },
  "/mr/blog/bhagyank-8-career-ani-paisa": {
   "published": "2026-11-29",
-  "modified": "2026-12-05",
-  "hash": "18207e4b95ac136c"
+  "modified": "2026-12-07",
+  "hash": "3ac629988c66b3be"
  },
  "/mr/blog/bhagyank-9-career": {
   "published": "2026-12-05",
-  "modified": "2026-12-05",
-  "hash": "5137c6bfda98fd9a"
+  "modified": "2026-12-07",
+  "hash": "0b3b7698152bc518"
  },
  "/mr/blog/bhagyank-kasa-kadhaycha": {
   "published": "2026-11-27",
@@ -366,8 +371,8 @@
  },
  "/sitemap": {
   "published": "2026-11-24",
-  "modified": "2026-12-06",
-  "hash": "67b0a704a53f3105"
+  "modified": "2026-12-07",
+  "hash": "9d0d53c6d50c7132"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
