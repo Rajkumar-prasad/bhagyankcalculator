@@ -67,7 +67,7 @@
  "/blog": {
   "published": "2026-11-24",
   "modified": "2026-12-08",
-  "hash": "66cb2c8b6ea43e75"
+  "hash": "92418c0bca1d04a7"
  },
  "/blog/bhagyank-11-or-2": {
   "published": "2026-12-01",
@@ -196,8 +196,8 @@
  },
  "/hi/blog/bacche-ka-bhagyank": {
   "published": "2026-12-03",
-  "modified": "2026-12-03",
-  "hash": "6f33c8450b68e91d"
+  "modified": "2026-12-08",
+  "hash": "648a434a89f04178"
  },
  "/hi/blog/bhagyank-3-career": {
   "published": "2026-12-02",
@@ -271,8 +271,13 @@
  },
  "/hi/blog/mulank-aur-bhagyank-me-antar": {
   "published": "2026-11-25",
-  "modified": "2026-12-03",
-  "hash": "7ba3be8b5fb27e97"
+  "modified": "2026-12-08",
+  "hash": "a18b974c6d761b70"
+ },
+ "/hi/blog/namank-kaise-nikale": {
+  "published": "2026-12-08",
+  "modified": "2026-12-08",
+  "hash": "21f9b2ff1e850ec2"
  },
  "/hi/blog/shaadi-ke-liye-mulank-bhagyank-milan": {
   "published": "2026-11-24",
@@ -392,7 +397,7 @@
  "/sitemap": {
   "published": "2026-11-24",
   "modified": "2026-12-08",
-  "hash": "dee5c054ec6d791a"
+  "hash": "1b4acbc22c15460d"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
