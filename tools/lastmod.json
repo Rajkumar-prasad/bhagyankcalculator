@@ -66,8 +66,8 @@
  },
  "/blog": {
   "published": "2026-11-24",
-  "modified": "2026-12-07",
-  "hash": "3a246b0576b95145"
+  "modified": "2026-12-08",
+  "hash": "5924eee1d6f5f2df"
  },
  "/blog/bhagyank-11-or-2": {
   "published": "2026-12-01",
@@ -351,8 +351,8 @@
  },
  "/mr/blog/bhagyank-kasa-kadhaycha": {
   "published": "2026-11-27",
-  "modified": "2026-12-04",
-  "hash": "2be59bac1f49c31f"
+  "modified": "2026-12-08",
+  "hash": "dc9fd854619ad12c"
  },
  "/mr/blog/janmatarkhevarun-shubh-rang": {
   "published": "2026-12-04",
@@ -364,10 +364,15 @@
   "modified": "2026-12-02",
   "hash": "b4f1e3e1acebafac"
  },
+ "/mr/blog/lo-shu-grid-kasa-banvaycha": {
+  "published": "2026-12-08",
+  "modified": "2026-12-08",
+  "hash": "7d6fc3398afb51a8"
+ },
  "/mr/blog/mulank-ani-bhagyank-farak": {
   "published": "2026-12-01",
-  "modified": "2026-12-05",
-  "hash": "c92817ff37fce789"
+  "modified": "2026-12-08",
+  "hash": "e6a80e962b5d2e17"
  },
  "/namank-calculator": {
   "published": "2026-11-24",
@@ -381,8 +386,8 @@
  },
  "/sitemap": {
   "published": "2026-11-24",
-  "modified": "2026-12-07",
-  "hash": "93ddd8a1016bebb1"
+  "modified": "2026-12-08",
+  "hash": "c7968267dad59ae2"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
