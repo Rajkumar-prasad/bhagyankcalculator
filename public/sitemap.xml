@@ -356,15 +356,21 @@
   </url>
   <url>
     <loc>https://www.bhagyank-calculator.online/blog</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.bhagyank-calculator.online/sitemap</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.bhagyank-calculator.online/hi/blog/bhagyank-ke-anusar-ratna</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.bhagyank-calculator.online/mr/blog/lo-shu-grid-kasa-banvaycha</loc>
@@ -524,7 +530,7 @@
   </url>
   <url>
     <loc>https://www.bhagyank-calculator.online/hi/blog/mulank-1-bhagyank-8</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -584,7 +590,7 @@
   </url>
   <url>
     <loc>https://www.bhagyank-calculator.online/hi/blog/mulank-aur-bhagyank-me-antar</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

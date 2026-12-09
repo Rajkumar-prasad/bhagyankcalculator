@@ -66,8 +66,8 @@
  },
  "/blog": {
   "published": "2026-11-24",
-  "modified": "2026-12-08",
-  "hash": "92418c0bca1d04a7"
+  "modified": "2026-12-09",
+  "hash": "389863e24a9f5685"
  },
  "/blog/bhagyank-11-or-2": {
   "published": "2026-12-01",
@@ -224,6 +224,11 @@
   "modified": "2026-12-02",
   "hash": "877be2fe541a9ad2"
  },
+ "/hi/blog/bhagyank-ke-anusar-ratna": {
+  "published": "2026-12-09",
+  "modified": "2026-12-09",
+  "hash": "d10262a8cd1041f0"
+ },
  "/hi/blog/lo-shu-grid-golden-yog": {
   "published": "2026-11-30",
   "modified": "2026-12-06",
@@ -251,8 +256,8 @@
  },
  "/hi/blog/mulank-1-bhagyank-8": {
   "published": "2026-11-30",
-  "modified": "2026-12-05",
-  "hash": "d24f9e42e536b644"
+  "modified": "2026-12-09",
+  "hash": "9ac14e2284aac76b"
  },
  "/hi/blog/mulank-2-bhagyank-9": {
   "published": "2026-12-05",
@@ -271,8 +276,8 @@
  },
  "/hi/blog/mulank-aur-bhagyank-me-antar": {
   "published": "2026-11-25",
-  "modified": "2026-12-08",
-  "hash": "a18b974c6d761b70"
+  "modified": "2026-12-09",
+  "hash": "cc5cb2184f35f872"
  },
  "/hi/blog/namank-kaise-nikale": {
   "published": "2026-12-08",
@@ -396,8 +401,8 @@
  },
  "/sitemap": {
   "published": "2026-11-24",
-  "modified": "2026-12-08",
-  "hash": "1b4acbc22c15460d"
+  "modified": "2026-12-09",
+  "hash": "1d80bf4ae7d5f492"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
