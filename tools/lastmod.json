@@ -67,7 +67,7 @@
  "/blog": {
   "published": "2026-11-24",
   "modified": "2026-12-10",
-  "hash": "9adebc5f143beaf6"
+  "hash": "5d04d4fe6c409fd1"
  },
  "/blog/bhagyank-11-or-2": {
   "published": "2026-12-01",
@@ -76,8 +76,13 @@
  },
  "/blog/bhagyank-2-marriage": {
   "published": "2026-12-06",
-  "modified": "2026-12-06",
-  "hash": "6673549185acc079"
+  "modified": "2026-12-10",
+  "hash": "59bc0208330a754d"
+ },
+ "/blog/bhagyank-9-marriage": {
+  "published": "2026-12-10",
+  "modified": "2026-12-10",
+  "hash": "61b5dfd2f4adcdec"
  },
  "/blog/bhagyank-vs-life-path-number": {
   "published": "2026-12-03",
@@ -422,7 +427,7 @@
  "/sitemap": {
   "published": "2026-11-24",
   "modified": "2026-12-10",
-  "hash": "95f74d058da2cfb1"
+  "hash": "1795813361d5352f"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
