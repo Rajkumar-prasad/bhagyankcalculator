@@ -356,15 +356,21 @@
   </url>
   <url>
     <loc>https://www.bhagyank-calculator.online/blog</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.bhagyank-calculator.online/sitemap</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.bhagyank-calculator.online/blog/bhagyank-4-marriage</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.bhagyank-calculator.online/mr/blog/bhagyank-5-career</loc>
@@ -374,7 +380,7 @@
   </url>
   <url>
     <loc>https://www.bhagyank-calculator.online/blog/bhagyank-7-marriage</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -476,7 +482,7 @@
   </url>
   <url>
     <loc>https://www.bhagyank-calculator.online/blog/bhagyank-2-marriage</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
