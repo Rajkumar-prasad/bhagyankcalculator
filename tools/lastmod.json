@@ -66,8 +66,8 @@
  },
  "/blog": {
   "published": "2026-11-24",
-  "modified": "2026-12-13",
-  "hash": "d80464f61e0a5bc9"
+  "modified": "2026-12-14",
+  "hash": "e37b7f83c300dc31"
  },
  "/blog/bhagyank-1-marriage": {
   "published": "2026-12-13",
@@ -101,8 +101,8 @@
  },
  "/blog/bhagyank-vs-life-path-number": {
   "published": "2026-12-03",
-  "modified": "2026-12-03",
-  "hash": "f7d4361375f7a5a7"
+  "modified": "2026-12-14",
+  "hash": "b3547b6ea78c7d53"
  },
  "/blog/lo-shu-grid-missing-1": {
   "published": "2026-12-01",
@@ -166,8 +166,13 @@
  },
  "/blog/mulank-bhagyank-combination": {
   "published": "2026-11-24",
-  "modified": "2026-12-13",
-  "hash": "f9b3f6704ef3dfe6"
+  "modified": "2026-12-14",
+  "hash": "536cddb5e5cb3d47"
+ },
+ "/blog/namank-vs-bhagyank": {
+  "published": "2026-12-14",
+  "modified": "2026-12-14",
+  "hash": "54fa93b7a94ca68a"
  },
  "/blog/repeated-numbers-lo-shu-grid": {
   "published": "2026-11-29",
@@ -471,8 +476,8 @@
  },
  "/sitemap": {
   "published": "2026-11-24",
-  "modified": "2026-12-13",
-  "hash": "cb4437953a568d50"
+  "modified": "2026-12-14",
+  "hash": "3295ef7fe96eebe1"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
