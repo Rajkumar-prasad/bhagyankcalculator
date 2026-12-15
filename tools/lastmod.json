@@ -67,7 +67,7 @@
  "/blog": {
   "published": "2026-11-24",
   "modified": "2026-12-15",
-  "hash": "11934e8dbdf1bcf7"
+  "hash": "3c72ccaa046ce8be"
  },
  "/blog/bhagyank-1-marriage": {
   "published": "2026-12-13",
@@ -251,8 +251,8 @@
  },
  "/hi/blog/bhagyank-4-career": {
   "published": "2026-11-30",
-  "modified": "2026-12-03",
-  "hash": "7075f55d3b700ec1"
+  "modified": "2026-12-15",
+  "hash": "80d2cb7589faf2d9"
  },
  "/hi/blog/bhagyank-5-business": {
   "published": "2026-12-03",
@@ -263,6 +263,11 @@
   "published": "2026-11-29",
   "modified": "2026-12-14",
   "hash": "f3a17446b81ecb7b"
+ },
+ "/hi/blog/bhagyank-7-career": {
+  "published": "2026-12-15",
+  "modified": "2026-12-15",
+  "hash": "5935ca6f2061b71f"
  },
  "/hi/blog/bhagyank-8-career-aur-paisa": {
   "published": "2026-11-27",
@@ -337,7 +342,7 @@
  "/hi/blog/mulank-7-bhagyank-7": {
   "published": "2026-12-15",
   "modified": "2026-12-15",
-  "hash": "9864929e4b19da78"
+  "hash": "d381270c99ba5a35"
  },
  "/hi/blog/mulank-8-bhagyank-8": {
   "published": "2026-12-02",
@@ -492,7 +497,7 @@
  "/sitemap": {
   "published": "2026-11-24",
   "modified": "2026-12-15",
-  "hash": "bd95992079250db3"
+  "hash": "fe5026a063fbd12e"
  },
  "/terms-and-conditions": {
   "published": "2026-11-24",
